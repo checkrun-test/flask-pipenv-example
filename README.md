@@ -10,7 +10,7 @@ Set up Python environment:
 $ pipenv install
 ```
 
-To create a virtual environment you just execute the `$ pipenv shell`.
+To create a virtual environment you just execute the `$ pipenv shell`.d
 
 Run a development server:
 
