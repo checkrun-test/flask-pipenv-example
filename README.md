@@ -6,7 +6,7 @@ Flask application using Pipenv and Docker.s
 
 Set up Python environment:
 
-```shell
+```shellf
 $ pipenv install
 ```
 
